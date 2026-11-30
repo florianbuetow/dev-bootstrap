@@ -437,9 +437,10 @@ xx() {
 }
 
 cc() {
-  local msg="Please onboard onto this project."
-  [ -n "$*" ] && msg="$msg And then: $*"
-  claude "$msg"
+  case "${1:-}" in
+    haiku|sonnet|opus|fable) set -- --model "$@" ;;
+  esac
+  CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 claude "$@"
 }
 
 haiku() {

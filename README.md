@@ -281,7 +281,8 @@ ss                # Clear screen and show git status when inside a repo
 js                # just stats for the current project, falling back to just status
 x "prompt"        # Quick Claude wrapper
 xx "prompt"       # Raw Claude wrapper
-cc "prompt"       # Claude project onboarding wrapper
+cc                # Claude Code Mode with the configured model
+cc opus "prompt"  # Code Mode with haiku, sonnet, opus, or fable
 work 20m          # Work timer
 rest 5m           # Break timer
 loop 10s "date"   # Repeat a command at an interval
