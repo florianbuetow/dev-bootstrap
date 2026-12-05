@@ -579,3 +579,17 @@ ffluna() {
     codex --no-daemon -m gpt-6-luna -c model_reasoning_effort="max"
   fi
 }
+
+# Gemini shortcuts (Antigravity CLI) at medium effort; the effort is part of the model name.
+_gemini_run() {
+  local model="$1"; shift
+  if [ -n "$*" ]; then
+    agy --model "$model" -i "$*"
+  else
+    agy --model "$model"
+  fi
+}
+
+neon() { _gemini_run gemini-4-neon-medium "$@" }
+carbon() { _gemini_run gemini-4-carbon-medium "$@" }
+hydrogen() { _gemini_run gemini-4-hydrogen-medium "$@" }

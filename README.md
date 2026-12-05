@@ -976,3 +976,14 @@ shared background server cannot take a per-session effort at launch.
 sol "prompt"
 astra hi "prompt"
 ```
+
+### Gemini CLI Shortcuts
+
+[`scripts/aliases.sh`](scripts/aliases.sh) defines `neon`, `carbon`, and `hydrogen`,
+which launch the Antigravity CLI (`agy`) with Gemini 4 Neon, Carbon, and Hydrogen
+at medium effort.
+
+```bash
+neon "prompt"
+hydrogen
+```
