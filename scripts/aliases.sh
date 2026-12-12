@@ -568,7 +568,7 @@ luna() { _codex_run gpt-6-luna medium "$@" }
 Luna() { luna "$@" }
 LUNA() { luna "$@" }
 
-astra() { _codex_run gpt-6.2-astra medium "$@" }
+astra() { _codex_run gpt-6.3-astra medium "$@" }
 Astra() { astra "$@" }
 ASTRA() { astra "$@" }
 

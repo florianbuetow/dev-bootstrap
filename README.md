@@ -966,7 +966,7 @@ Source the scripts from `.zshrc` as shown in [`zshrc.example`](zshrc.example).
 
 [`scripts/aliases.sh`](scripts/aliases.sh) defines model/effort shortcuts for Codex CLI.
 `sol`, `terra`, `luna`, and `astra` run `gpt-6.2-sol`, `gpt-6.1-terra`,
-`gpt-6-luna`, and `gpt-6.2-astra` at medium reasoning effort. Like the Claude
+`gpt-6-luna`, and `gpt-6.3-astra` at medium reasoning effort. Like the Claude
 wrappers, all Codex wrappers take an optional effort word as the first
 argument: low, med[ium], hi[gh], x[hi[gh]], m[ax]. They run with `--no-daemon`,
 so every session uses exactly the model and effort it was launched with; Codex's
