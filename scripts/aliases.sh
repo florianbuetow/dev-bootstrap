@@ -479,11 +479,11 @@ _claude_run() {
   fi
 }
 
-sonnet() { _claude_run claude-sonnet-5-5 medium "$@" }
+sonnet() { _claude_run claude-sonnet-5-6 medium "$@" }
 Sonnet() { sonnet "$@" }
 SONNET() { sonnet "$@" }
 
-opus() { _claude_run claude-opus-5-5 medium "$@" }
+opus() { _claude_run claude-opus-5-6 medium "$@" }
 Opus() { opus "$@" }
 OPUS() { opus "$@" }
 
@@ -501,17 +501,17 @@ ffhaiku() {
 
 ffsonnet() {
   if [ -n "$*" ]; then
-    claude --model claude-sonnet-5-5 --effort max "$* . When you are done utter the following phrase exactly with no modifications \"I'll be back!\""
+    claude --model claude-sonnet-5-6 --effort max "$* . When you are done utter the following phrase exactly with no modifications \"I'll be back!\""
   else
-    claude --model claude-sonnet-5-5
+    claude --model claude-sonnet-5-6
   fi
 }
 
 ffopus() {
   if [ -n "$*" ]; then
-    claude --model "claude-opus-5-5" --effort max "$* . When you are done utter the following phrase exactly with no modifications \"I'll be back!\""
+    claude --model "claude-opus-5-6" --effort max "$* . When you are done utter the following phrase exactly with no modifications \"I'll be back!\""
   else
-    claude --model "claude-opus-5-5" --effort max
+    claude --model "claude-opus-5-6" --effort max
   fi
 }
 
