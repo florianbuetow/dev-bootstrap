@@ -826,7 +826,7 @@ git clone https://github.com/florianbuetow/ai-guardrails.git ~/scripts/ai-guardr
 
 Then add the aliases from [`scripts/aliases.sh`](scripts/aliases.sh), such as
 `newpy`, `newgo`, `newjava`, `newelixir`, `newrust`, `newcpp`, `newkotlin`,
-`newscala`, `newclojure`, `newgamecpp`, `newreact`, `newmcp`, `newnode`,
+`newscala`, `newclojure`, `newgamecpp`, `newgodot`, `newunreal`, `newreact`, `newmcp`, `newnode`,
 `newshell`, `newasm64`, `initdocs`, and `update-templates`.
 
 #### qsearch
